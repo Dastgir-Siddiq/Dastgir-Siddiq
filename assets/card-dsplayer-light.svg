@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 178" width="432" height="178" role="img" aria-label="DS Player: Built-in audio/video codecs &amp; online subtitles. Displays rich metadata &amp; posters from Media Organizer.">
+  <title>DS Player</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <radialGradient id="gl" cx="0.96" cy="0.04" r="0.95">
+      <stop offset="0" stop-color="#059669" stop-opacity="0.14"/>
+      <stop offset="0.65" stop-color="#059669" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#059669" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#059669" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#059669" stop-opacity="0.75"/>
+      <stop offset="0.65" stop-color="#059669" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#059669" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="432" height="178" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .t{font-family:'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif;font-weight:700;font-size:20.5px;fill:#0F172A;letter-spacing:-0.2px}
+    .sub{font-family:'JetBrains Mono','SF Mono','Cascadia Code','Liberation Mono',ui-monospace,monospace;font-weight:500;font-size:11px;fill:#047857;opacity:0.96}
+    .d{font-family:'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif;font-size:13.2px;fill:#475569}
+    .halo{fill:none;stroke:#059669;stroke-width:1.4;opacity:0;transform-box:fill-box;transform-origin:center;animation:halo 3.8s ease-out -1.2s infinite}
+    .dot{animation:pulse 2.4s ease-in-out -1.2s infinite}
+    @keyframes halo{0%{transform:scale(1);opacity:0.52}100%{transform:scale(1.88);opacity:0}}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:0.35}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <g clip-path="url(#c)">
+    <rect width="432" height="178" fill="url(#bg)"/>
+    <rect width="432" height="178" fill="url(#gl)"/>
+    <rect x="32" y="0" width="368" height="2" fill="url(#topLine)"/>
+    <circle cx="366" cy="28" r="1.0" fill="#6366F1" opacity="0.36"/>
+    <circle cx="392" cy="46" r="0.8" fill="#6366F1" opacity="0.28"/>
+    <circle cx="344" cy="62" r="0.7" fill="#6366F1" opacity="0.22"/>
+    <circle cx="386" cy="134" r="1.1" fill="#6366F1" opacity="0.3"/>
+    <circle cx="318" cy="22" r="0.65" fill="#6366F1" opacity="0.2"/>
+    <circle class="halo" cx="48" cy="46" r="24"/>
+    <rect x="24" y="22" width="48" height="48" rx="14" fill="#059669" fill-opacity="0.12" stroke="#059669" stroke-opacity="0.42" stroke-width="1.4"/>
+    <g transform="translate(36 34)" fill="none" stroke="#059669" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="9.5"/><polygon points="10 8.5 16 12 10 15.5 10 8.5"/>
+    </g>
+    <text class="t" x="86" y="45">DS Player</text>
+    <text class="sub" x="86" y="63">Smali · Java · Android Media Player</text>
+    <rect x="341.0" y="22" width="67.0" height="22" rx="11" fill="#059669" fill-opacity="0.11" stroke="#059669" stroke-opacity="0.42" stroke-width="1"/>
+    <circle class="dot" cx="352.0" cy="33" r="3" fill="#047857"/>
+    <text x="382.0" y="36.8" font-size="10.2" font-weight="700" letter-spacing="0.2" fill="#047857" font-family="'JetBrains Mono','SF Mono','Cascadia Code','Liberation Mono',ui-monospace,monospace" text-anchor="middle">v1.0.0</text>
+    <text class="d" x="24" y="99">Built-in audio/video codecs &amp; online subtitles. Displays</text>
+    <text class="d" x="24" y="118">rich metadata &amp; posters from Media Organizer.</text>
+    <rect x="24" y="136" width="53.5" height="23" rx="11.5" fill="#F1F5F9" stroke="#059669" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="50.75" y="151.2" font-size="11" font-weight="600" fill="#334155" font-family="'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif" text-anchor="middle">Smali</text>
+    <rect x="85.5" y="136" width="46.8" height="23" rx="11.5" fill="#F1F5F9" stroke="#059669" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="108.9" y="151.2" font-size="11" font-weight="600" fill="#334155" font-family="'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif" text-anchor="middle">Java</text>
+    <rect x="140.3" y="136" width="60.2" height="23" rx="11.5" fill="#F1F5F9" stroke="#059669" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="170.4" y="151.2" font-size="11" font-weight="600" fill="#334155" font-family="'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif" text-anchor="middle">Codecs</text>
+    <rect x="208.5" y="136" width="80.3" height="23" rx="11.5" fill="#F1F5F9" stroke="#059669" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="248.65" y="151.2" font-size="11" font-weight="600" fill="#334155" font-family="'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif" text-anchor="middle">Subtitles</text>
+  </g>
+  <rect x="0.75" y="0.75" width="430.5" height="176.5" rx="17.25" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+</svg>

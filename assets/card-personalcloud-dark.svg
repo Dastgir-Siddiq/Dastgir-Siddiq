@@ -1,36 +1,102 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 165" width="420" height="165" role="img" aria-label="Personal Cloud: High-speed local Wi-Fi file server &amp; media streaming app for multi-device Android syncing.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 158" width="880" height="158" role="img" aria-label="Personal Cloud: High-speed Android local Wi-Fi file server with direct TCP/OkHttp streaming, PIN-paired auth, up to 3 simultaneous servers, thumbnails, and chunked uploads.">
   <title>Personal Cloud</title>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1026"/><stop offset="1" stop-color="#080C1A"/></linearGradient>
-    <radialGradient id="gl" cx="1" cy="0" r=".9">
-      <stop offset="0" stop-color="#06B6D4" stop-opacity=".2"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1026"/>
+      <stop offset="1" stop-color="#070B1A"/>
+    </linearGradient>
+    <radialGradient id="gl" cx="0.88" cy="0.5" r="0.52">
+      <stop offset="0" stop-color="#06B6D4" stop-opacity="0.20"/>
+      <stop offset="0.65" stop-color="#A78BFA" stop-opacity="0.10"/>
       <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
     </radialGradient>
-    <clipPath id="c"><rect width="420" height="165" rx="18"/></clipPath>
+    <linearGradient id="topLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#06B6D4" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#06B6D4" stop-opacity="0.78"/>
+      <stop offset="0.7" stop-color="#A78BFA" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="880" height="158" rx="18"/></clipPath>
   </defs>
   <style>
-    .t{font-family:"SF Pro Display","Segoe UI Variable Display","Segoe UI","Inter",sans-serif;font-weight:700;font-size:21px;fill:#E6EDF3}
-    .d{font-family:"SF Pro Display","Segoe UI Variable Display","Segoe UI","Inter",sans-serif;font-size:14px;fill:#94A3B8}
-    .halo{fill:none;stroke:#06B6D4;stroke-width:1.5;opacity:0;transform-box:fill-box;transform-origin:center;animation:halo 3.6s ease-out 0.0s infinite}
-    @keyframes halo{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.9);opacity:0}}
+    .t{font-family:'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif;font-weight:700;font-size:21px;fill:#E6EDF3;letter-spacing:-0.2px}
+    .sub{font-family:'JetBrains Mono','SF Mono','Cascadia Code','Liberation Mono',ui-monospace,monospace;font-weight:500;font-size:11px;fill:#06B6D4;opacity:0.92}
+    .d{font-family:'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif;font-size:13.4px;fill:#94A3B8}
+    .lbl{font-family:'JetBrains Mono','SF Mono','Cascadia Code','Liberation Mono',ui-monospace,monospace;font-size:9.5px;font-weight:600;fill:#94A3B8;text-anchor:middle}
+    .halo{fill:none;stroke:#06B6D4;stroke-width:1.4;opacity:0;transform-box:fill-box;transform-origin:center;animation:halo 3.8s ease-out -0.9s infinite}
+    .hubRing{fill:none;stroke:#06B6D4;stroke-width:1.2;opacity:0;transform-box:fill-box;transform-origin:center;animation:halo 3.2s ease-out infinite}
+    .flow{stroke-dasharray:5 6;animation:dash 2.2s linear infinite}
+    .flow2{stroke-dasharray:5 6;animation:dash 2.6s linear infinite reverse}
+    .dot{animation:pulse 2.4s ease-in-out -0.6s infinite}
+    @keyframes halo{0%{transform:scale(1);opacity:0.50}100%{transform:scale(1.85);opacity:0}}
+    @keyframes dash{to{stroke-dashoffset:-22}}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:0.35}}
     @media(prefers-reduced-motion:reduce){*{animation:none!important}}
   </style>
   <g clip-path="url(#c)">
-    <rect width="420" height="165" fill="url(#bg)"/>
-    <rect width="420" height="165" fill="url(#gl)"/>
-    <circle class="halo" cx="48" cy="45" r="24"/>
-    <rect x="24" y="21" width="48" height="48" rx="14" fill="#06B6D4" fill-opacity=".12" stroke="#06B6D4" stroke-opacity=".4" stroke-width="1.5"/>
-    <g transform="translate(36 33) scale(1.0)" fill="none" stroke="#06B6D4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/><polyline points="8 13 12 9 16 13"/><line x1="12" y1="9" x2="12" y2="17"/></g>
-    <text class="t" x="86" y="52">Personal Cloud</text>
-    <text class="d" x="24" y="93">High-speed local Wi-Fi file server &amp; media</text>
-    <text class="d" x="24" y="112">streaming app for multi-device Android syncing.</text>
-    <rect x="24" y="128" width="61.0" height="22" rx="11" fill="#1E293B" stroke="#06B6D4" stroke-opacity=".3" stroke-width="1"/>
-    <text x="54.5" y="143" font-size="11" font-weight="600" fill="#CBD5E1" font-family="'SF Pro Display','Segoe UI',sans-serif" text-anchor="middle">Kotlin</text>
-    <rect x="93.0" y="128" width="106.0" height="22" rx="11" fill="#1E293B" stroke="#06B6D4" stroke-opacity=".3" stroke-width="1"/>
-    <text x="146.0" y="143" font-size="11" font-weight="600" fill="#CBD5E1" font-family="'SF Pro Display','Segoe UI',sans-serif" text-anchor="middle">Wi-Fi Direct</text>
-    <rect x="207.0" y="128" width="91.0" height="22" rx="11" fill="#1E293B" stroke="#06B6D4" stroke-opacity=".3" stroke-width="1"/>
-    <text x="252.5" y="143" font-size="11" font-weight="600" fill="#CBD5E1" font-family="'SF Pro Display','Segoe UI',sans-serif" text-anchor="middle">Material 3</text>
+    <rect width="880" height="158" fill="url(#bg)"/>
+    <rect width="880" height="158" fill="url(#gl)"/>
+    <rect x="64" y="0" width="752" height="2" fill="url(#topLine)"/>
+    <circle cx="518" cy="24" r="0.9" fill="#E2E8F0" opacity="0.35"/>
+    <circle cx="840" cy="26" r="1.0" fill="#E2E8F0" opacity="0.42"/>
+    <circle cx="610" cy="128" r="0.75" fill="#E2E8F0" opacity="0.25"/>
+    <circle cx="792" cy="134" r="0.9" fill="#E2E8F0" opacity="0.32"/>
+    <circle cx="694" cy="18" r="0.7" fill="#E2E8F0" opacity="0.25"/>
+    <circle cx="468" cy="138" r="0.7" fill="#E2E8F0" opacity="0.22"/>
 
+    <!-- Left Content -->
+    <circle class="halo" cx="48" cy="44" r="24"/>
+    <rect x="24" y="20" width="48" height="48" rx="14" fill="#06B6D4" fill-opacity="0.12" stroke="#06B6D4" stroke-opacity="0.42" stroke-width="1.4"/>
+    <g transform="translate(36 32)" fill="none" stroke="#06B6D4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>
+      <polyline points="8 13 12 9 16 13"/>
+      <line x1="12" y1="9" x2="12" y2="17"/>
+    </g>
+    <text class="t" x="86" y="42">Personal Cloud</text>
+    <text class="sub" x="86" y="60">Local Wi-Fi File Server &amp; Media Streaming</text>
+    <rect x="461.5" y="22" width="86.5" height="22" rx="11" fill="#06B6D4" fill-opacity="0.14" stroke="#06B6D4" stroke-opacity="0.42" stroke-width="1"/>
+    <circle class="dot" cx="472.5" cy="33" r="3" fill="#06B6D4"/>
+    <text x="512.25" y="36.8" font-size="10.2" font-weight="700" letter-spacing="0.2" fill="#06B6D4" font-family="'JetBrains Mono','SF Mono','Cascadia Code','Liberation Mono',ui-monospace,monospace" text-anchor="middle">100+ MB/s</text>
+    <text class="d" x="24" y="88">High-speed direct TCP / OkHttp file server between Android devices — zero internet</text>
+    <text class="d" x="24" y="106">or third-party cloud needed. PIN pairing, thumbnails &amp; chunked GB uploads.</text>
+    <rect x="24" y="120" width="60.2" height="23" rx="11.5" fill="#111A33" stroke="#06B6D4" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="54.1" y="135.2" font-size="11" font-weight="600" fill="#CBD5E1" font-family="'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif" text-anchor="middle">Kotlin</text>
+    <rect x="92.2" y="120" width="100.4" height="23" rx="11.5" fill="#111A33" stroke="#06B6D4" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="142.4" y="135.2" font-size="11" font-weight="600" fill="#CBD5E1" font-family="'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif" text-anchor="middle">OkHttp / TCP</text>
+    <rect x="200.6" y="120" width="93.7" height="23" rx="11.5" fill="#111A33" stroke="#06B6D4" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="247.45" y="135.2" font-size="11" font-weight="600" fill="#CBD5E1" font-family="'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif" text-anchor="middle">Local Wi-Fi</text>
+    <rect x="302.3" y="120" width="73.6" height="23" rx="11.5" fill="#111A33" stroke="#06B6D4" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="339.1" y="135.2" font-size="11" font-weight="600" fill="#CBD5E1" font-family="'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif" text-anchor="middle">PIN Auth</text>
+    <rect x="383.9" y="120" width="100.4" height="23" rx="11.5" fill="#111A33" stroke="#06B6D4" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="434.1" y="135.2" font-size="11" font-weight="600" fill="#CBD5E1" font-family="'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif" text-anchor="middle">Video Stream</text>
+
+    <!-- Right Visual: "My Network" 3-Server Orbital Hub -->
+    <rect x="564" y="16" width="292" height="126" rx="14" fill="#0D1530" fill-opacity="0.72" stroke="#1E2A4A" stroke-width="1"/>
+    <text class="lbl" x="710" y="33">MY NETWORK · 3 SERVERS</text>
+    <g stroke-width="1.6" stroke-linecap="round" fill="none">
+      <line class="flow" x1="710" y1="74" x2="620" y2="55.5" stroke="#06B6D4"/>
+      <line class="flow2" x1="710" y1="74" x2="800" y2="55.5" stroke="#A78BFA"/>
+      <line class="flow" x1="710" y1="74" x2="710" y2="112" stroke="#34D399"/>
+    </g>
+    <!-- Hub Node -->
+    <circle class="hubRing" cx="710" cy="74" r="19"/>
+    <circle cx="710" cy="74" r="19" fill="#111C3D" stroke="#06B6D4" stroke-width="1.6"/>
+    <g transform="translate(701 65)" fill="none" stroke="#06B6D4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="1" width="12" height="16" rx="2.5"/>
+      <line x1="8" y1="13.5" x2="10" y2="13.5"/>
+    </g>
+    <!-- Server 1 -->
+    <rect x="576" y="42" width="84" height="27" rx="9" fill="#111C3D" stroke="#06B6D4" stroke-opacity="0.55" stroke-width="1.2"/>
+    <circle cx="588" cy="55.5" r="3" fill="#06B6D4"/>
+    <text x="623.5" y="59" font-size="9.8" font-weight="600" fill="#CBD5E1" font-family="'JetBrains Mono','SF Mono','Cascadia Code','Liberation Mono',ui-monospace,monospace" text-anchor="middle">Server 1</text>
+    <!-- Server 2 -->
+    <rect x="760" y="42" width="84" height="27" rx="9" fill="#111C3D" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="1.2"/>
+    <circle cx="772" cy="55.5" r="3" fill="#A78BFA"/>
+    <text x="807.5" y="59" font-size="9.8" font-weight="600" fill="#CBD5E1" font-family="'JetBrains Mono','SF Mono','Cascadia Code','Liberation Mono',ui-monospace,monospace" text-anchor="middle">Server 2</text>
+    <!-- Server 3 -->
+    <rect x="668" y="105" width="84" height="26" rx="9" fill="#111C3D" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.2"/>
+    <circle cx="680" cy="118" r="3" fill="#34D399"/>
+    <text x="715.5" y="121.5" font-size="9.8" font-weight="600" fill="#CBD5E1" font-family="'JetBrains Mono','SF Mono','Cascadia Code','Liberation Mono',ui-monospace,monospace" text-anchor="middle">Server 3</text>
   </g>
-  <rect x=".75" y=".75" width="418.5" height="163.5" rx="17.25" fill="none" stroke="#1E2A4A" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="878.5" height="156.5" rx="17.25" fill="none" stroke="#1E2A4A" stroke-width="1.5"/>
 </svg>

@@ -1,23 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 64" width="560" height="64" role="img" aria-label="Tech Stack">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 54" width="880" height="54" role="img" aria-label="Tech Stack">
   <title>Tech Stack</title>
   <defs>
-    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="24" y1="0" x2="230" y2="0"><stop offset="0" stop-color="#ffd700"/><stop offset="1" stop-color="#ff6b9d"/></linearGradient>
+    <linearGradient id="secG" gradientUnits="userSpaceOnUse" x1="16" y1="0" x2="336.0" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.55" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <filter id="secGlow" x="-10%" y="-80%" width="120%" height="260%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
   </defs>
   <style>
-    .h{font-family:"SF Pro Display","Segoe UI Variable Display","Segoe UI","Inter","Helvetica Neue",Arial,system-ui,sans-serif;font-weight:800;font-size:28px;fill:#e6edf3;text-anchor:middle}
-    .run{animation:run 4s ease-in-out infinite}
-    @keyframes run{0%,100%{stroke-dashoffset:220}50%{stroke-dashoffset:-780}}
+    .h{font-family:'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif;font-weight:800;font-size:24px;letter-spacing:0.3px;fill:#E6EDF3;text-anchor:middle}
+    .run{animation:run 4.2s ease-in-out infinite}
+    .spark{transform-box:fill-box;transform-origin:center;animation:tw 3.4s ease-in-out infinite}
+    .spark2{animation-delay:-1.7s}
+    @keyframes run{0%,100%{stroke-dashoffset:210}50%{stroke-dashoffset:-790}}
+    @keyframes tw{0%,100%{opacity:0.35;transform:scale(0.85)}50%{opacity:1;transform:scale(1.12)}}
     @media(prefers-reduced-motion:reduce){*{animation:none!important}}
   </style>
-  <text class="h" x="280" y="43" textLength="156" lengthAdjust="spacingAndGlyphs">Tech Stack</text>
-  <g fill="none" stroke="url(#g)" stroke-linecap="round" stroke-linejoin="round">
+  <g fill="none" stroke="url(#secG)" stroke-linecap="round" stroke-linejoin="round">
     <g>
-      <path d="M24 34H103.6q5 -8 10 0h10l4 5l6 -30l6 40l4 -15h12q9 -12 18 0H199.6" pathLength="1000" stroke-opacity=".3" stroke-width="2"/>
-      <path class="run" d="M24 34H103.6q5 -8 10 0h10l4 5l6 -30l6 40l4 -15h12q9 -12 18 0H199.6" pathLength="1000" stroke-width="2.6" stroke-dasharray="220 780" stroke-dashoffset="220"/>
+      <path d="M16 27H214.0q6 -9 12 0h12l4 6l7 -30l7 38l4 -14h12q8 -11 16 0H336.0" pathLength="1000" stroke-opacity="0.28" stroke-width="1.8"/>
+      <path class="run" d="M16 27H214.0q6 -9 12 0h12l4 6l7 -30l7 38l4 -14h12q8 -11 16 0H336.0" pathLength="1000" stroke-width="4.2" stroke-dasharray="210 790" stroke-dashoffset="210" opacity="0.38" filter="url(#secGlow)"/>
+      <path class="run" d="M16 27H214.0q6 -9 12 0h12l4 6l7 -30l7 38l4 -14h12q8 -11 16 0H336.0" pathLength="1000" stroke-width="2.2" stroke-dasharray="210 790" stroke-dashoffset="210"/>
     </g>
-    <g transform="translate(560 0) scale(-1 1)">
-      <path d="M24 34H103.6q5 -8 10 0h10l4 5l6 -30l6 40l4 -15h12q9 -12 18 0H199.6" pathLength="1000" stroke-opacity=".3" stroke-width="2"/>
-      <path class="run" d="M24 34H103.6q5 -8 10 0h10l4 5l6 -30l6 40l4 -15h12q9 -12 18 0H199.6" pathLength="1000" stroke-width="2.6" stroke-dasharray="220 780" stroke-dashoffset="220"/>
+    <g transform="translate(880 0) scale(-1 1)">
+      <path d="M16 27H214.0q6 -9 12 0h12l4 6l7 -30l7 38l4 -14h12q8 -11 16 0H336.0" pathLength="1000" stroke-opacity="0.28" stroke-width="1.8"/>
+      <path class="run" d="M16 27H214.0q6 -9 12 0h12l4 6l7 -30l7 38l4 -14h12q8 -11 16 0H336.0" pathLength="1000" stroke-width="4.2" stroke-dasharray="210 790" stroke-dashoffset="210" opacity="0.38" filter="url(#secGlow)"/>
+      <path class="run" d="M16 27H214.0q6 -9 12 0h12l4 6l7 -30l7 38l4 -14h12q8 -11 16 0H336.0" pathLength="1000" stroke-width="2.2" stroke-dasharray="210 790" stroke-dashoffset="210"/>
     </g>
   </g>
+  <path class="spark" d="M350.0 21l1.8 4.2l4.2 1.8l-4.2 1.8l-1.8 4.2l-1.8 -4.2l-4.2 -1.8l4.2 -1.8z" fill="#A78BFA"/>
+  <path class="spark spark2" d="M530.0 21l1.8 4.2l4.2 1.8l-4.2 1.8l-1.8 4.2l-1.8 -4.2l-4.2 -1.8l4.2 -1.8z" fill="#F472B6"/>
+  <text class="h" x="440" y="35">Tech Stack</text>
 </svg>

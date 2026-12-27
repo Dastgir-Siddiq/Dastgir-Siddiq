@@ -1,36 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 165" width="420" height="165" role="img" aria-label="Media Organizer: Intelligent automated sorting for movies, TV series &amp; subtitles with recursive junk cleanup.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 178" width="432" height="178" role="img" aria-label="Media Organizer: Sorts movies, TV series &amp; subtitles with IMDb ratings, poster/metadata embedding, 7 languages &amp; undo.">
   <title>Media Organizer</title>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F8FAFC"/></linearGradient>
-    <radialGradient id="gl" cx="1" cy="0" r=".9">
-      <stop offset="0" stop-color="#7C3AED" stop-opacity=".2"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <radialGradient id="gl" cx="0.96" cy="0.04" r="0.95">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.14"/>
+      <stop offset="0.65" stop-color="#7C3AED" stop-opacity="0.08"/>
       <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
     </radialGradient>
-    <clipPath id="c"><rect width="420" height="165" rx="18"/></clipPath>
+    <linearGradient id="topLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#7C3AED" stop-opacity="0.75"/>
+      <stop offset="0.65" stop-color="#7C3AED" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="432" height="178" rx="18"/></clipPath>
   </defs>
   <style>
-    .t{font-family:"SF Pro Display","Segoe UI Variable Display","Segoe UI","Inter",sans-serif;font-weight:700;font-size:21px;fill:#1E293B}
-    .d{font-family:"SF Pro Display","Segoe UI Variable Display","Segoe UI","Inter",sans-serif;font-size:14px;fill:#475569}
-    .halo{fill:none;stroke:#7C3AED;stroke-width:1.5;opacity:0;transform-box:fill-box;transform-origin:center;animation:halo 3.6s ease-out -0.6s infinite}
-    @keyframes halo{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.9);opacity:0}}
+    .t{font-family:'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif;font-weight:700;font-size:20.5px;fill:#0F172A;letter-spacing:-0.2px}
+    .sub{font-family:'JetBrains Mono','SF Mono','Cascadia Code','Liberation Mono',ui-monospace,monospace;font-weight:500;font-size:11px;fill:#6D28D9;opacity:0.96}
+    .d{font-family:'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif;font-size:13.2px;fill:#475569}
+    .halo{fill:none;stroke:#7C3AED;stroke-width:1.4;opacity:0;transform-box:fill-box;transform-origin:center;animation:halo 3.8s ease-out 0s infinite}
+    .dot{animation:pulse 2.4s ease-in-out 0s infinite}
+    @keyframes halo{0%{transform:scale(1);opacity:0.52}100%{transform:scale(1.88);opacity:0}}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:0.35}}
     @media(prefers-reduced-motion:reduce){*{animation:none!important}}
   </style>
   <g clip-path="url(#c)">
-    <rect width="420" height="165" fill="url(#bg)"/>
-    <rect width="420" height="165" fill="url(#gl)"/>
-    <circle class="halo" cx="48" cy="45" r="24"/>
-    <rect x="24" y="21" width="48" height="48" rx="14" fill="#7C3AED" fill-opacity=".12" stroke="#7C3AED" stroke-opacity=".4" stroke-width="1.5"/>
-    <g transform="translate(36 33) scale(1.0)" fill="none" stroke="#7C3AED" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"/><polygon points="10 11 15 14 10 17 10 11"/></g>
-    <text class="t" x="86" y="52">Media Organizer</text>
-    <text class="d" x="24" y="93">Intelligent automated sorting for movies, TV</text>
-    <text class="d" x="24" y="112">series &amp; subtitles with recursive junk cleanup.</text>
-    <rect x="24" y="128" width="61.0" height="22" rx="11" fill="#F1F5F9" stroke="#7C3AED" stroke-opacity=".3" stroke-width="1"/>
-    <text x="54.5" y="143" font-size="11" font-weight="600" fill="#475569" font-family="'SF Pro Display','Segoe UI',sans-serif" text-anchor="middle">Python</text>
-    <rect x="93.0" y="128" width="113.5" height="22" rx="11" fill="#F1F5F9" stroke="#7C3AED" stroke-opacity=".3" stroke-width="1"/>
-    <text x="149.75" y="143" font-size="11" font-weight="600" fill="#475569" font-family="'SF Pro Display','Segoe UI',sans-serif" text-anchor="middle">Subtitle Sync</text>
-    <rect x="214.5" y="128" width="91.0" height="22" rx="11" fill="#F1F5F9" stroke="#7C3AED" stroke-opacity=".3" stroke-width="1"/>
-    <text x="260.0" y="143" font-size="11" font-weight="600" fill="#475569" font-family="'SF Pro Display','Segoe UI',sans-serif" text-anchor="middle">Automation</text>
-
+    <rect width="432" height="178" fill="url(#bg)"/>
+    <rect width="432" height="178" fill="url(#gl)"/>
+    <rect x="32" y="0" width="368" height="2" fill="url(#topLine)"/>
+    <circle cx="366" cy="28" r="1.0" fill="#6366F1" opacity="0.36"/>
+    <circle cx="392" cy="46" r="0.8" fill="#6366F1" opacity="0.28"/>
+    <circle cx="344" cy="62" r="0.7" fill="#6366F1" opacity="0.22"/>
+    <circle cx="386" cy="134" r="1.1" fill="#6366F1" opacity="0.3"/>
+    <circle cx="318" cy="22" r="0.65" fill="#6366F1" opacity="0.2"/>
+    <circle class="halo" cx="48" cy="46" r="24"/>
+    <rect x="24" y="22" width="48" height="48" rx="14" fill="#7C3AED" fill-opacity="0.12" stroke="#7C3AED" stroke-opacity="0.42" stroke-width="1.4"/>
+    <g transform="translate(36 34)" fill="none" stroke="#7C3AED" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"/><polygon points="10 11 15 14 10 17 10 11"/>
+    </g>
+    <text class="t" x="86" y="45">Media Organizer</text>
+    <text class="sub" x="86" y="63">Kotlin · Jetpack Compose · Material 3</text>
+    <rect x="341.0" y="22" width="67.0" height="22" rx="11" fill="#7C3AED" fill-opacity="0.11" stroke="#7C3AED" stroke-opacity="0.42" stroke-width="1"/>
+    <circle class="dot" cx="352.0" cy="33" r="3" fill="#6D28D9"/>
+    <text x="382.0" y="36.8" font-size="10.2" font-weight="700" letter-spacing="0.2" fill="#6D28D9" font-family="'JetBrains Mono','SF Mono','Cascadia Code','Liberation Mono',ui-monospace,monospace" text-anchor="middle">v1.2.0</text>
+    <text class="d" x="24" y="99">Sorts movies, TV series &amp; subtitles with IMDb ratings,</text>
+    <text class="d" x="24" y="118">poster/metadata embedding, 7 languages &amp; undo.</text>
+    <rect x="24" y="136" width="60.2" height="23" rx="11.5" fill="#F1F5F9" stroke="#7C3AED" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="54.1" y="151.2" font-size="11" font-weight="600" fill="#334155" font-family="'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif" text-anchor="middle">Kotlin</text>
+    <rect x="92.2" y="136" width="66.9" height="23" rx="11.5" fill="#F1F5F9" stroke="#7C3AED" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="125.65" y="151.2" font-size="11" font-weight="600" fill="#334155" font-family="'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif" text-anchor="middle">Compose</text>
+    <rect x="167.1" y="136" width="46.8" height="23" rx="11.5" fill="#F1F5F9" stroke="#7C3AED" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="190.5" y="151.2" font-size="11" font-weight="600" fill="#334155" font-family="'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif" text-anchor="middle">Room</text>
+    <rect x="221.9" y="136" width="46.8" height="23" rx="11.5" fill="#F1F5F9" stroke="#7C3AED" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="245.3" y="151.2" font-size="11" font-weight="600" fill="#334155" font-family="'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif" text-anchor="middle">IMDb</text>
   </g>
-  <rect x=".75" y=".75" width="418.5" height="163.5" rx="17.25" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="430.5" height="176.5" rx="17.25" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
 </svg>

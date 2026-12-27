@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284 166" width="284" height="166" role="img" aria-label="OrangeFox Recovery for OnePlus Pad 2 (caihong · OPD2403): Unofficial · Magisk 31.1 bundled">
+  <title>OnePlus Pad 2 — OrangeFox Recovery</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1026"/>
+      <stop offset="1" stop-color="#070B1A"/>
+    </linearGradient>
+    <radialGradient id="gl" cx="0.95" cy="0.05" r="0.95">
+      <stop offset="0" stop-color="#F97316" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F97316" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#F97316" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#F97316" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="284" height="166" rx="16"/></clipPath>
+  </defs>
+  <style>
+    .t{font-family:'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif;font-weight:700;font-size:17.5px;fill:#E6EDF3;letter-spacing:-0.2px}
+    .sub{font-family:'JetBrains Mono','SF Mono','Cascadia Code','Liberation Mono',ui-monospace,monospace;font-weight:500;font-size:10.5px;fill:#FB923C;opacity:0.96}
+    .d{font-family:'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif;font-size:12.2px;fill:#94A3B8}
+    .halo{fill:none;stroke:#F97316;stroke-width:1.3;opacity:0;transform-box:fill-box;transform-origin:center;animation:halo 3.9s ease-out 0s infinite}
+    .dot{animation:pulse 2.4s ease-in-out 0s infinite}
+    @keyframes halo{0%{transform:scale(1);opacity:0.48}100%{transform:scale(1.85);opacity:0}}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:0.35}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <g clip-path="url(#c)">
+    <rect width="284" height="166" fill="url(#bg)"/>
+    <rect width="284" height="166" fill="url(#gl)"/>
+    <rect x="24" y="0" width="236" height="2" fill="url(#topLine)"/>
+    <circle cx="252" cy="24" r="0.85" fill="#E2E8F0" opacity="0.34"/>
+    <circle cx="266" cy="54" r="0.7" fill="#E2E8F0" opacity="0.25"/>
+    <circle cx="242" cy="134" r="0.9" fill="#E2E8F0" opacity="0.28"/>
+    <circle class="halo" cx="38" cy="38" r="19"/>
+    <rect x="19" y="19" width="38" height="38" rx="11" fill="#F97316" fill-opacity="0.12" stroke="#F97316" stroke-opacity="0.42" stroke-width="1.3"/>
+    <g transform="translate(27.5 27.5) scale(0.88)" fill="none" stroke="#F97316" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3 21 8 12 13 3 8Z"/>
+      <path d="M3 12l9 5 9-5"/>
+      <path d="M3 16l9 5 9-5"/>
+    </g>
+    <rect x="204.5" y="22" width="60.5" height="22" rx="11" fill="#F97316" fill-opacity="0.14" stroke="#F97316" stroke-opacity="0.42" stroke-width="1"/>
+    <circle class="dot" cx="215.5" cy="33" r="3" fill="#FB923C"/>
+    <text x="242.25" y="36.8" font-size="10.2" font-weight="700" letter-spacing="0.2" fill="#FB923C" font-family="'JetBrains Mono','SF Mono','Cascadia Code','Liberation Mono',ui-monospace,monospace" text-anchor="middle">R12.0</text>
+    <text class="t" x="19" y="79">OnePlus Pad 2</text>
+    <text class="sub" x="19" y="96">caihong · OPD2403</text>
+    <text class="d" x="19" y="116">Unofficial · Magisk 31.1 bundled</text>
+    <rect x="19" y="128" width="80.3" height="23" rx="11.5" fill="#111A33" stroke="#F97316" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="59.15" y="143.2" font-size="11" font-weight="600" fill="#CBD5E1" font-family="'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif" text-anchor="middle">OrangeFox</text>
+    <rect x="106.3" y="128" width="73.6" height="23" rx="11.5" fill="#111A33" stroke="#F97316" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="143.1" y="143.2" font-size="11" font-weight="600" fill="#CBD5E1" font-family="'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif" text-anchor="middle">Fastboot</text>
+    <rect x="186.9" y="128" width="60.2" height="23" rx="11.5" fill="#111A33" stroke="#F97316" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="217.0" y="143.2" font-size="11" font-weight="600" fill="#CBD5E1" font-family="'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif" text-anchor="middle">Magisk</text>
+  </g>
+  <rect x="0.75" y="0.75" width="282.5" height="164.5" rx="15.25" fill="none" stroke="#1E2A4A" stroke-width="1.5"/>
+</svg>

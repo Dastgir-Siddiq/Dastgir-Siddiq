@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 54" width="880" height="54" role="img" aria-label="Custom Recoveries">
+  <title>Custom Recoveries</title>
+  <defs>
+    <linearGradient id="secG" gradientUnits="userSpaceOnUse" x1="16" y1="0" x2="282.8" y2="0">
+      <stop offset="0" stop-color="#FDE047"/>
+      <stop offset="0.55" stop-color="#F97316"/>
+      <stop offset="1" stop-color="#FB7185"/>
+    </linearGradient>
+    <filter id="secGlow" x="-10%" y="-80%" width="120%" height="260%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+  </defs>
+  <style>
+    .h{font-family:'SF Pro Display','Segoe UI Variable Display','Segoe UI','Inter',Arial,system-ui,sans-serif;font-weight:800;font-size:24px;letter-spacing:0.3px;fill:#E6EDF3;text-anchor:middle}
+    .run{animation:run 4.2s ease-in-out infinite}
+    .spark{transform-box:fill-box;transform-origin:center;animation:tw 3.4s ease-in-out infinite}
+    .spark2{animation-delay:-1.7s}
+    @keyframes run{0%,100%{stroke-dashoffset:210}50%{stroke-dashoffset:-790}}
+    @keyframes tw{0%,100%{opacity:0.35;transform:scale(0.85)}50%{opacity:1;transform:scale(1.12)}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <g fill="none" stroke="url(#secG)" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <path d="M16 27H160.8q6 -9 12 0h12l4 6l7 -30l7 38l4 -14h12q8 -11 16 0H282.8" pathLength="1000" stroke-opacity="0.28" stroke-width="1.8"/>
+      <path class="run" d="M16 27H160.8q6 -9 12 0h12l4 6l7 -30l7 38l4 -14h12q8 -11 16 0H282.8" pathLength="1000" stroke-width="4.2" stroke-dasharray="210 790" stroke-dashoffset="210" opacity="0.38" filter="url(#secGlow)"/>
+      <path class="run" d="M16 27H160.8q6 -9 12 0h12l4 6l7 -30l7 38l4 -14h12q8 -11 16 0H282.8" pathLength="1000" stroke-width="2.2" stroke-dasharray="210 790" stroke-dashoffset="210"/>
+    </g>
+    <g transform="translate(880 0) scale(-1 1)">
+      <path d="M16 27H160.8q6 -9 12 0h12l4 6l7 -30l7 38l4 -14h12q8 -11 16 0H282.8" pathLength="1000" stroke-opacity="0.28" stroke-width="1.8"/>
+      <path class="run" d="M16 27H160.8q6 -9 12 0h12l4 6l7 -30l7 38l4 -14h12q8 -11 16 0H282.8" pathLength="1000" stroke-width="4.2" stroke-dasharray="210 790" stroke-dashoffset="210" opacity="0.38" filter="url(#secGlow)"/>
+      <path class="run" d="M16 27H160.8q6 -9 12 0h12l4 6l7 -30l7 38l4 -14h12q8 -11 16 0H282.8" pathLength="1000" stroke-width="2.2" stroke-dasharray="210 790" stroke-dashoffset="210"/>
+    </g>
+  </g>
+  <path class="spark" d="M296.8 21l1.8 4.2l4.2 1.8l-4.2 1.8l-1.8 4.2l-1.8 -4.2l-4.2 -1.8l4.2 -1.8z" fill="#F97316"/>
+  <path class="spark spark2" d="M583.2 21l1.8 4.2l4.2 1.8l-4.2 1.8l-1.8 4.2l-1.8 -4.2l-4.2 -1.8l4.2 -1.8z" fill="#FB7185"/>
+  <text class="h" x="440" y="35">Custom Recoveries</text>
+</svg>
